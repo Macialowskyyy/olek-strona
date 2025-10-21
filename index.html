@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portoryko - Piękna Wyspa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🏝️ Portoryko 🏝️</h1>
+        <p>Odkryj piękno Karaibów</p>
+    </header>
+
+    <nav>
+        <a href="#" onclick="showPage('strona-glowna')" class="active" id="nav-glowna">Strona Główna</a>
+        <a href="#" onclick="showPage('kultura')" id="nav-kultura">Kultura i Historia</a>
+        <a href="#" onclick="showPage('turystyka')" id="nav-turystyka">Turystyka</a>
+    </nav>
+
+    <div class="container">
+        <!-- Strona Główna -->
+        <div id="strona-glowna" class="page active">
+            <div class="hero">
+                <h2>Witaj w Portoryko!</h2>
+                <p>Portoryko to niesamowita wyspa na Karaibach, będąca terytorium Stanów Zjednoczonych, która łączy bogatą historię, wspaniałą kulturę i przepiękne plaże.</p>
+            </div>
+
+            <div class="content-section">
+                <h3>Podstawowe Informacje</h3>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>📍 Lokalizacja</h4>
+                        <p>Karaiby, między Morzem Karaibskim a Oceanem Atlantyckim</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>👥 Populacja</h4>
+                        <p>Około 3,2 miliona mieszkańców</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>🏛️ Stolica</h4>
+                        <p>San Juan</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>🗣️ Języki</h4>
+                        <p>Hiszpański i angielski</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <h3>O Wyspie</h3>
+                <p>Portoryko, oficjalnie Wolne Stowarzyszone Państwo Portoryko, to archipelag składający się z głównej wyspy i kilku mniejszych wysp. Jest znane ze swojego tropikalnego klimatu, pięknych plaż, lasów deszczowych i bogatej kultury łączącej wpływy hiszpańskie, afrykańskie i karaibskie.</p>
+                <p style="margin-top: 15px;">Wyspa oferuje niesamowitą różnorodność - od historycznego San Juan z fortecami z XVI wieku, przez bioluminescencyjne zatoki, po las deszczowy El Yunque będący jedynym tropikalnym lasem deszczowym w systemie lasów narodowych USA.</p>
+            </div>
+        </div>
+
+        <!-- Kultura i Historia -->
+        <div id="kultura" class="page">
+            <div class="hero">
+                <h2>Kultura i Historia Portoryko</h2>
+                <p>Bogata historia i żywa kultura karaibskiej wyspy</p>
+            </div>
+
+            <div class="content-section">
+                <h3>Historia</h3>
+                <p>Historia Portoryko sięga tysięcy lat wstecz:</p>
+                <ul>
+                    <li><strong>Przed 1493:</strong> Wyspa zamieszkana przez tubylczy lud Taíno</li>
+                    <li><strong>1493:</strong> Krzysztof Kolumb odkrywa wyspę podczas swojej drugiej podróży</li>
+                    <li><strong>1508:</strong> Juan Ponce de León zakłada pierwsze hiszpańskie osiedle</li>
+                    <li><strong>1898:</strong> Portoryko staje się terytorium USA po wojnie hiszpańsko-amerykańskiej</li>
+                    <li><strong>1952:</strong> Portoryko otrzymuje status Wolnego Stowarzyszonego Państwa</li>
+                </ul>
+            </div>
+
+            <div class="content-section">
+                <h3>Kultura</h3>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>🎵 Muzyka</h4>
+                        <p>Portoryko jest kolebką reggaetonu i salsy. Znani artyści to Bad Bunny, Daddy Yankee i Marc Anthony.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>🍽️ Kuchnia</h4>
+                        <p>Tradycyjne dania to mofongo, arroz con gandules, lechón i pasteles.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>🎨 Sztuka</h4>
+                        <p>Bogate tradycje w malarstwie, rzeźbie i rzemiosłach ludowych, szczególnie w rzeźbieniu świętych (santos).</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>🎉 Święta</h4>
+                        <p>Liczne festiwale przez cały rok, w tym Fiestas de la Calle San Sebastián w styczniu.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <h3>Język i Tożsamość</h3>
+                <p>Portorykańczycy mają silne poczucie tożsamości kulturowej, łącząc hiszpańskie dziedzictwo z karaibskimi tradycjami i amerykańskimi wpływami. Hiszpański jest głównym językiem, choć angielski jest również szeroko używany.</p>
+            </div>
+        </div>
+
+        <!-- Turystyka -->
+        <div id="turystyka" class="page">
+            <div class="hero">
+                <h2>Turystyka w Portoryko</h2>
+                <p>Odkryj najpiękniejsze miejsca wyspy</p>
+            </div>
+
+            <div class="content-section">
+                <h3>Główne Atrakcje Turystyczne</h3>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>🏰 Stare San Juan</h4>
+                        <p>Historyczna dzielnica z kolorowymi budynkami, fortecami El Morro i San Cristóbal oraz brukowanymi uliczkami.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>🌴 El Yunque</h4>
+                        <p>Jedyny tropikalny las deszczowy w systemie lasów narodowych USA z wodospadami i unikalną florą.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>✨ Zatoki Bioluminescencyjne</h4>
+                        <p>Mosquito Bay w Vieques to najbardziej bioluminescencyjna zatoka na świecie!</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>🏖️ Plaże</h4>
+                        <p>Flamenco Beach w Culebra, Luquillo Beach i wiele innych przepięknych plaż.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>🌊 Cueva Ventana</h4>
+                        <p>Jaskinia z zapierającymi dech w piersiach widokami na dolinę.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>🎭 Camuy River Cave Park</h4>
+                        <p>Jeden z największych systemów jaskiniowych w półkuli zachodniej.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <h3>Praktyczne Informacje</h3>
+                <ul>
+                    <li><strong>Waluta:</strong> Dolar amerykański (USD)</li>
+                    <li><strong>Klimat:</strong> Tropikalny, ciepły przez cały rok (25-30°C)</li>
+                    <li><strong>Najlepszy czas na wizytę:</strong> Grudzień - kwiecień (pora sucha)</li>
+                    <li><strong>Transport:</strong> Wynajem samochodu zalecany do zwiedzania wyspy</li>
+                    <li><strong>Bezpieczeństwo:</strong> Ogólnie bezpieczne, standardowe środki ostrożności</li>
+                    <li><strong>Internet i telefon:</strong> Doskonałe połączenia, amerykańskie sieci działają bez roamingu</li>
+                </ul>
+            </div>
+
+            <div class="content-section">
+                <h3>Aktywności</h3>
+                <p>Portoryko oferuje mnóstwo możliwości dla każdego:</p>
+                <ul>
+                    <li>Nurkowanie i snorkeling w krystalicznie czystych wodach</li>
+                    <li>Surfing na plażach północnego wybrzeża</li>
+                    <li>Wędrówki po lasach deszczowych</li>
+                    <li>Zwiedzanie historycznych fortów i muzeów</li>
+                    <li>Degustacja lokalnej kuchni w food trucks i restauracjach</li>
+                    <li>Obserwacja żółwi morskich</li>
+                    <li>Jazda konna na plażach</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Portoryko - Strona Informacyjna | Stworzona z pasją do Karaibów</p>
+    </footer>
+
+    <script>
+        function showPage(pageId) {
+            const pages = document.querySelectorAll('.page');
+            pages.forEach(page => page.classList.remove('active'));
+            
+            const navLinks = document.querySelectorAll('nav a');
+            navLinks.forEach(link => link.classList.remove('active'));
+            
+            document.getElementById(pageId).classList.add('active');
+            document.getElementById('nav-' + pageId.split('-')[0]).classList.add('active');
+        }
+    </script>
+</body>
+</html>
